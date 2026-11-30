@@ -1,0 +1,1 @@
+ALTER SEQUENCE nudge_user_seq RENAME TO app_user_seq;

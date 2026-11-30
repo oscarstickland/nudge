@@ -1,0 +1,8 @@
+CREATE SEQUENCE IF NOT EXISTS nudge_user_seq START WITH 1 INCREMENT BY 50;
+
+CREATE TABLE nudge_user
+(
+    id    BIGINT NOT NULL,
+    email VARCHAR(255),
+    CONSTRAINT pk_nudge_user PRIMARY KEY (id)
+);

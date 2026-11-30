@@ -1,0 +1,1 @@
+ALTER TABLE nudge_user RENAME TO app_user;
