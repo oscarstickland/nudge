@@ -2,6 +2,7 @@ plugins {
 	java
 	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
+	id("org.springdoc.openapi-gradle-plugin") version "1.9.0"
 }
 
 group = "com.oscarstickland"
@@ -32,4 +33,10 @@ dependencies {
 
 tasks.withType<Test> {
 	useJUnitPlatform()
+}
+
+openApi {
+	apiDocsUrl.set("http://localhost:8080/docs/api")
+	outputDir.set(file("$projectDir"))
+	outputFileName.set("openapi.json")
 }

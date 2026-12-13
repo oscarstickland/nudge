@@ -1,0 +1,18 @@
+tasks:
+  nudgeapi/:
+  nudgeapi/bootRun:
+    cmd: ["./gradlew", "bootRun"]
+    cwd: "nudgeapi"
+    autostart: true
+  nudgeapi/openApi:
+    cmd: ["./gradlew", "generateOpenApiDocs"]
+    cwd: "nudgeapi"
+  nudgeweb/:
+  nudgeweb/bun:
+    cmd: ["bun", "dev"]
+    cwd: "nudgeweb"
+    autostart: true
+  nudgeweb/orval:
+    cmd: ["bun", "run", "orval", "--watch"]
+    cwd: "nudgeweb"
+    autostart: true
