@@ -7,6 +7,9 @@ tasks:
   nudgeapi/openApi:
     cmd: ["./gradlew", "generateOpenApiDocs"]
     cwd: "nudgeapi"
+  nudgeapi/migrate:
+    cmd: "flyway -url=jdbc:postgresql://localhost/nudge -user=postgres -password=postgres -locations=filesystem:src/main/resources/db/migration migrate"
+    cwd: "nudgeapi"
   nudgeweb/:
   nudgeweb/bun:
     cmd: ["bun", "dev"]

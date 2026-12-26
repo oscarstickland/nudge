@@ -38,3 +38,5 @@ out/
 
 # OpenAPI Spec
 openapi.json
+
+secrets.properties
